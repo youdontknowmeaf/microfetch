@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
+from subprocess import run as shit
 from os import system as cmd
 
-if cmd("uname | figlet") != 0:
+result = shit(["uname", "|", "figlet"])
+if result.returncode == 0:
     print("Install 'figlet' to show ASCII art!")
 print("-----SOFTWARE-----")
 print("System: ")
